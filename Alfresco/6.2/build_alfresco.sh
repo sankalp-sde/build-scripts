@@ -5,7 +5,7 @@
 # Instructions:
 # Download build script: wget https://raw.githubusercontent.com/linux-on-ibm-z/scripts/master/Alfresco/6.2/build_alfresco.sh
 # Execute build script: bash build_alfresco.sh    (provide -h for help)
-
+#Dummy PR
 set -e -o pipefail
 
 PACKAGE_NAME="alfresco"
